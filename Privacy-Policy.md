@@ -11,6 +11,6 @@ GNURoot Debian does not store, share, transmit or share any of your personal inf
 
 The permission this app uses that requires a privacy policy is READ_PHONE_STATE.  We are going to test the effect of removing this permission, because we don't believe it is needed, but for now, here is the promise that we don't do anything with your personal information.  
 
-Lastly, many of our apps are open source and if you would like to review them, please do so.  
+Lastly, this app is open source and if you would like to review it, please do so.  
 
 You may send questions related to this privacy policy to corbinlc@gmail.com 
